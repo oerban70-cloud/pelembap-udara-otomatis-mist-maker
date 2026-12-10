@@ -7,7 +7,7 @@ dingin. Begitu kelembapan naik melewati 55%, kabut mati sendiri. Histeresis
 dua ambang itu mencegah relay cetak-cetek di sekitar satu angka.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/jxNH5Eaw1kc
 
 ## Komponen
 
