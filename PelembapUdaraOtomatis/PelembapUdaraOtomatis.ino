@@ -1,4 +1,9 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/jxNH5Eaw1kc
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
   Pelembap Udara Otomatis — ESP32 + DHT22 + Relay + Mist Maker Ultrasonik + LCD I2C
   =================================================================================
   Masalah : udara kamar kering bikin tenggorokan gatal tiap bangun pagi.
