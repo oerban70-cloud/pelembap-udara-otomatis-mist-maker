@@ -9,6 +9,9 @@ dua ambang itu mencegah relay cetak-cetek di sekitar satu angka.
 Video penjelasan (60 detik):
 https://youtube.com/shorts/jxNH5Eaw1kc
 
+Video tutorial lengkap:
+https://www.youtube.com/watch?v=ElnqiNFSWVs
+
 ## Komponen
 
 | Bagian | Keterangan |
