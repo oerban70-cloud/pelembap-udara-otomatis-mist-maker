@@ -1,8 +1,8 @@
 /*
  * Video YouTube (Short): https://youtube.com/shorts/jxNH5Eaw1kc
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=ElnqiNFSWVs
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  */
-
 /*
   Pelembap Udara Otomatis — ESP32 + DHT22 + Relay + Mist Maker Ultrasonik + LCD I2C
   =================================================================================
